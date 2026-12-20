@@ -1,0 +1,10 @@
+configuration {
+    matching: "fuzzy";
+    sort: true;
+    levenshtein-sort: false;
+}
+/* Dark theme. */
+@import "~/.cache/wal/colors-rofi-dark"
+
+/* Light theme. */
+/* @import "~/.cache/wal/colors-rofi-light" */
